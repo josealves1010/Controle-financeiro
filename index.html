@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Controle Financeiro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <img src="./img/Meu Controle Financeiro.png" alt="logo" class="logo-app">
+        <h1> Meu Controle Financeiro</h1>
+
+        <div class="formulario">
+            <div class="campo">
+                <label for="nome-gasto">Nome do Gasto</label>
+                <input type="text" id="nome-gasto" placeholder="Ex: Mercado">
+            </div>
+
+            <div class="campo">
+                <label for="valor-gasto">Valor (R$)</label>
+                <input type="number" id="valor-gasto" placeholder="Ex: 250">
+            </div>
+
+            <div class="campo">
+                <label for="tipo-gasto">Tipo</label>
+                <select id="tipo-gasto">
+                    <option value="entrada">Entrada (Ganhei)</option>
+                    <option value="saida">Saída (Gastei)</option>
+                </select>
+            </div>
+
+            <button id="btn-adicionar">Adicionar Transação</button>
+        </div>
+
+        <div class="RESUMOS">
+            <div class="card">
+                <h3>Saldo Atual</h3>
+                <p id="saldo-atual" class="verde">R$ 0,00</p>
+            </div>
+            <div class="card">
+                <h3>Total Entradas</h3>
+                <p id="total-entradas">R$ 0,00</p>
+            </div>
+            <div class="card">
+                <h3>Total Saídas</h3>
+                <p id="total-saidas" class="vermelho">R$ 0,00</p>
+            </div>
+        </div>
+
+        <table class="tabela-gastos">
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th>Valor</th>
+                    <th>Tipo</th>
+                </tr>
+            </thead>
+            <tbody id="lista-transacoes">
+                </tbody>
+        </table>
+    </div>
+
+</body>
+    <script src="./script.js"></script>
+</html>
